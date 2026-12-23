@@ -1,0 +1,307 @@
+@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap');
+
+body{
+    margin:0px;
+}
+.bg-container {
+    background-image: linear-gradient(to right, black, black, #04286a);
+}
+
+.heading {
+    color: white;
+    padding: 0px 20px;
+    display: flex;
+    justify-content: space-between;
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+a {
+    color: white;
+    text-decoration: none;
+}
+
+.hero {
+    background-image: url("https://images.unsplash.com/photo-1611607546163-86e495caac68?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D");
+    background-size: cover;
+    color: white;
+    height: 500px;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero>h1 {
+    font-size: 45px;
+}
+
+.hero>p {
+    font-size: 18px;
+}
+
+@media (max-width:768px) {
+    .hero {
+        text-align: center;
+    }
+
+    .hero>h1 {
+        font-size: 36px;
+    }
+}
+
+.description {
+    height: 350px;
+    display: flex;
+    color: white;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.card {
+    max-width: 450px;
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 15px;
+    border-radius: 12px;
+}
+
+@media (max-width:768px) {
+    .description {
+        flex-direction: column;
+    }
+}
+
+.Albums {
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 400px;
+    justify-content: space-evenly;
+    margin: 20px;
+}
+
+.Albums>h1 {
+    font-size: 40px;
+}
+
+.songs-container {
+    display: flex;
+    justify-content: space-evenly;
+    gap: 30px;
+    width: 100%;
+}
+
+.song {
+    text-align: center;
+    background-color: #162541;
+    border-radius: 12px;
+    width: 200px;
+    height: 200px;
+    padding: 20px;
+    transition-property: width, height, padding;
+    transition-duration: 0.5s;
+}
+
+.song:hover {
+    width: 220px;
+    height: 240px;
+    padding: 30px;
+}
+
+img {
+    height: 150px;
+    width: 150px;
+    border-radius: 12px;
+    transition-property: width, height;
+    transition-duration: 0.5s;
+}
+
+img:hover {
+    height: 180px;
+    width: 180px;
+}
+
+.Tours {
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+    height: 300px;
+    margin: 20px;
+}
+
+.places-container {
+    display: flex;
+    justify-content: space-evenly;
+    gap: 20px;
+    padding: 20px;
+}
+
+.place {
+    background-color: #162541;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 15px;
+    border-radius: 16px;
+    width: 100%;
+    height: 180px;
+    transition-property: width, height;
+    transition-duration: 0.5s;
+}
+
+.place:hover {
+    width: 120%;
+    height: 200px;
+}
+
+.place p {
+    font-size: 24px;
+}
+
+.Merch {
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+    padding: 40px;
+}
+
+.merch-container {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 30px;
+    width: 100%;
+    flex-wrap: wrap;
+}
+
+.item {
+    background-color: #162541;
+    text-align: center;
+    border-radius: 12px;
+    width: 220px;
+    padding: 20px;
+    transition-property: width, padding;
+    transition-duration: 0.5s;
+}
+
+.item:hover {
+    width: 240px;
+    padding: 30px;
+}
+
+.item img {
+    height: 150px;
+    width: 150px;
+    border-radius: 12px;
+    transition-property: width, height;
+    transition-duration: 0.5s;
+}
+
+.item img:hover {
+    height: 180px;
+    width: 180px;
+}
+
+.footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.grid {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+@media (max-width:768px) {
+    .Albums {
+        height: 100%;
+    }
+
+    .songs-container {
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .Tours {
+        height: 100%;
+    }
+
+    .places-container {
+        flex-direction: column;
+    }
+
+    .place {
+        justify-content: center;
+        width: 90%;
+    }
+
+    .place:hover {
+        width: 95%;
+        height: 200px;
+    }
+
+    .merch-container {
+        flex-direction: column;
+    }
+}
+
+@media (min-width:1200px) {
+    .heading h1 {
+        font-size: 52px;
+    }
+
+    .heading p {
+        font-size: 24px;
+    }
+
+    .hero h1 {
+        font-size: 52px;
+    }
+
+    .hero p {
+        font-size: 24px;
+    }
+
+    .description h1 {
+        font-size: 45px;
+    }
+
+    .description p {
+        font-size: 24px;
+    }
+
+    .Albums h1 {
+        font-size: 52px;
+    }
+
+    .Albums h2 {
+        font-size: 28px;
+    }
+
+    .Tours>h1 {
+        font-size: 52px;
+    }
+
+    .Merch h1 {
+        font-size: 52px;
+    }
+
+    .Merch h2 {
+        font-size: 28px;
+    }
+}
